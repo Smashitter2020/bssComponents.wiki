@@ -1,2 +1,3 @@
-**Welcome to the bssComponents wiki!**
-Bee Swarm Simulator Components
+## Welcome to the bssComponents wiki!
+
+Using Bee Swarm Simulator Components 
